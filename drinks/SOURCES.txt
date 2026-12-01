@@ -1,0 +1,4 @@
+Drink artwork: original vector drawing in Drinks.cs, 2026-11-30.
+Brand marks used to depict the user's requested drinks; trademarks belong to their respective owners. No affiliation implied.
+HEYTEA: https://www.heytea.com/ ; source https://www-cos-cdn.heytea.com/static/images/logo.webp (losslessly converted to PNG).
+1点点: https://www.alittle-tea.com/ ; source https://www.alittle-tea.com/images/logo.png (original PNG).

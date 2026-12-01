@@ -1,0 +1,10 @@
+handover.wav
+One Siamese-cat meow from freemaster2's CC0 field recording.
+Edited excerpt from https://github.com/CureJe/sedentary-reminder/tree/main/assets/audio
+Source notes and original recording link: https://github.com/CureJe/sedentary-reminder/blob/main/assets/audio/README.md
+SHA-256 A102F04129D307C792128709A5CAE317EC6B9A1CE6EFB1FD15498E7EF7ED49FD
+
+greeting.wav is a different recording. Luke100000 recorded an eight-week-old kitten trying to get attention. CC0.
+https://freesound.org/people/Luke100000/sounds/476918/
+Source audio https://cdn.freesound.org/previews/476/476918_3211895-hq.mp3
+Excerpt 1.20 to 1.67 seconds, at its original pitch, with gentle filtering and fades.
